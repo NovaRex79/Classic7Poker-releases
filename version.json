@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/NovaRex79/Classic7Poker-releases/releases/download/v1.0.3/Classic7Poker-v1.0.3-release.apk",
-  "sizeBytes": 486512,
-  "sha256": "b6da3a0c928d617a59a9e381c33e314369562f2b54784285d9be5e2046c155f3",
-  "notes": "⚡ 고속 버튼 · 로비 3단 라운지 · AI 방 실시간 시뮬레이션 · 등급·성향 숨김 · 진행 중·만석 방 자유 입장 · AI 시차 입장과 [지금 바로 시작] 등 피드백 17~26번 10건 반영."
+  "version": "1.0.4",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/NovaRex79/Classic7Poker-releases/releases/download/v1.0.4/Classic7Poker-v1.0.4-release.apk",
+  "sizeBytes": 511144,
+  "sha256": "18e984e78a3df475cf5f4a785ba615fd8d76aacc746e3e24fc88a243f26b00e9",
+  "notes": "🚀 앱에서 바로 업데이트(다운로드·진행률·설치 창) · 🎨 미드나잇 네이비 배경 · ⚙️ 설정 머리줄 비침 수정 · 🔍 핀치 확대 차단 · 🍽️ 무료 휴식 30%·2분·이어하기 + 유료 음식 대폭 상향 · 🚪 판 끝나면 로비로 예약 + 결과 2초 뒤 자동 다음 판 · 🔧 전체 점검(29번) 반영"
 }
