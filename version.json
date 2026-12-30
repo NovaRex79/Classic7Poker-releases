@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
-  "versionCode": 3,
-  "apkUrl": "https://github.com/NovaRex79/Classic7Poker-releases/releases/download/v1.0.2/Classic7Poker-v1.0.2-release.apk",
-  "sizeBytes": 474224,
-  "sha256": "7a6ddf27af4371028f97343a57be894eb6754a516961acde28c611e2c12a259b",
-  "notes": "INTERNET 권한 추가 — 설정 → 업데이트의 [지금 업데이트 확인]이 실제로 동작합니다. 게임 화면과 기능은 v1.0.1과 동일합니다."
+  "version": "1.0.3",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/NovaRex79/Classic7Poker-releases/releases/download/v1.0.3/Classic7Poker-v1.0.3-release.apk",
+  "sizeBytes": 486512,
+  "sha256": "b6da3a0c928d617a59a9e381c33e314369562f2b54784285d9be5e2046c155f3",
+  "notes": "⚡ 고속 버튼 · 로비 3단 라운지 · AI 방 실시간 시뮬레이션 · 등급·성향 숨김 · 진행 중·만석 방 자유 입장 · AI 시차 입장과 [지금 바로 시작] 등 피드백 17~26번 10건 반영."
 }
