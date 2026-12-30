@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "versionCode": 2,
-  "apkUrl": "https://github.com/NovaRex79/Classic7Poker-releases/releases/download/v1.0.1/Classic7Poker-v1.0.1-release.apk",
+  "version": "1.0.2",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/NovaRex79/Classic7Poker-releases/releases/download/v1.0.2/Classic7Poker-v1.0.2-release.apk",
   "sizeBytes": 474224,
-  "sha256": "433b2d36f1c025150494aaba9f1b6788bb407ddaf9b0c6e4b4d34c84e257344f",
-  "notes": "설정·업데이트 탭, 로비·방 참여, AI 5종 목소리, 하프·콜/올인 칩 드롭 효과음 등 피드백 1~15번 반영"
+  "sha256": "7a6ddf27af4371028f97343a57be894eb6754a516961acde28c611e2c12a259b",
+  "notes": "INTERNET 권한 추가 — 설정 → 업데이트의 [지금 업데이트 확인]이 실제로 동작합니다. 게임 화면과 기능은 v1.0.1과 동일합니다."
 }
